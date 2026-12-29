@@ -124,7 +124,7 @@ where required.
 ## License
 
 Personal, non-commercial, home use only. See [LICENSE](LICENSE). For any other use, contact
-**Konstantinos Bonikos &lt;k.bonikos@protonmail.ch&gt;**.
+the author at the address given there.
 
 ## Acknowledgements
 

@@ -20,7 +20,7 @@ license explicitly permits inspecting and test-running the code for security rev
 If you find a security issue, please report it privately rather than opening a public
 issue:
 
-- Email: **k.bonikos@protonmail.ch**
+- By e-mail, to the contact address in [LICENSE](LICENSE)
 
 Please include steps to reproduce and the affected version/commit. Thank you for helping
 keep users safe.
